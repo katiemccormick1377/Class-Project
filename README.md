@@ -1,10 +1,10 @@
 # Winter HAB Analysis: Chesapeake Bay Dinoflagellate Data
 
-This project explores two winter–spring bloom-forming dinoflagellates in the Chesapeake Bay, *Heterocapsa triquetra* and *Prorocentrum minimum*. It combines more than 40 years (1984–2025) of Chesapeake Bay Program (CBP) cell counts, surface water temperature, and salinity from 6 monitoring locations in the Upper, Middle, and Lower Bay (CB1.1, CB2.2, CB4.3C, CB5.2, WE4.2, and LE5.5/LE5.5-W) to describe when and where each species occurs and blooms, and the temperature and salinity conditions associated with high abundances. This work also supports my Master's thesis research on these species' distribution and environmental drivers.
+This project explores two winter-spring bloom-forming dinoflagellates in the Chesapeake Bay, *Kryptoperidinium triquetrum* (formerly *Heterocapsa triquetra*) and *Prorocentrum cordatum* (formerly *Prorocentrum minimum*). It combines more than 40 years (1984-2025) of Chesapeake Bay Program (CBP) cell counts, surface water temperature, and salinity from 6 monitoring locations in the Upper, Middle, and Lower Bay (CB1.1, CB2.2, CB4.3C, CB5.2, WE4.2, and LE5.5/LE5.5-W) to describe when and where each species occurs and blooms, and the temperature and salinity conditions associated with high abundances. This work also supports my Master's thesis research on these species' distribution and environmental drivers.
 
 ## Central question
 
-How do temperature and salinity shape when and where *H. triquetra* and *P. minimum* reach high abundances in the Chesapeake Bay?
+How do temperature and salinity shape when and where *K. triquetrum* and *P. cordatum* reach high abundances in the Chesapeake Bay?
 
 1. When and where do the two species occur and bloom?
 2. What temperature and salinity conditions are associated with high abundances?
@@ -12,7 +12,7 @@ How do temperature and salinity shape when and where *H. triquetra* and *P. mini
 
 ## Data
 
-All phytoplankton and water quality data are public and come from the Chesapeake Bay Program DataHub. The raw downloads were combined into one spreadsheet per dataset, which are included in the `Data` folder.
+All phytoplankton and water quality data are public and come from the Chesapeake Bay Program DataHub. The raw downloads were combined into one spreadsheet per dataset, which are included in the `Data` folder. The CBP data record the two species under their former names (*Heterocapsa triquetra* and *Prorocentrum minimum*), so those names appear in the raw data and some variable names in the code.
 
 - **Phytoplankton counts** (cells/L): CBP Phytoplankton Monitoring, taxonomic counts. https://datahub.chesapeakebay.net/LivingResources (Plankton → Phytoplankton → Taxonomic Data). Also described at https://www.chesapeakebay.net/what/downloads/baywide-cbp-plankton-database
 - **Temperature (°C) and salinity (ppt)**: CBP Tidal Water Quality Monitoring (MAIN project, parameters WTEMP and SALINITY). https://datahub.chesapeakebay.net/WaterQuality
@@ -57,7 +57,7 @@ The notebook runs from top to bottom in this order:
 
 ## Main findings
 
-*H. triquetra* is a cold-water (below ~10–12 °C), moderately salty winter–spring species of the Middle and Lower Bay. *P. minimum* occurs year-round in brackish to salty water and reaches high abundances mainly in spring, with blooms concentrated in the Middle Bay in April and May. Temperature, salinity, and season predict where and when each species occurs well, but not when it reaches high abundance.
+*K. triquetrum* is a cold-water (below ~10–12 °C), moderately salty winter–spring species of the Middle and Lower Bay. *P. cordatum* occurs year-round in brackish to salty water and reaches high abundances mainly in spring, with blooms concentrated in the Middle Bay in April and May. Temperature, salinity, and season predict where and when each species occurs well, but not when it reaches high abundance.
 
 ## AI use
 
