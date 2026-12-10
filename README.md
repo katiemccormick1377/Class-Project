@@ -23,11 +23,20 @@ Files in `Data`:
 - `hab_surface_compiled.csv`: the cleaned surface dataset (one row per station per sampling date, with both datasets matched), created by the notebook
 - `chesapeake_land.geojson`: land outline for the station map, from Natural Earth 10 m land polygons (public domain, https://www.naturalearthdata.com), clipped to the Chesapeake Bay area
 
+## Report and presentation
+
+- `Report/Report.docx`: final project report
+- `Presentation/Presentation.pptx`: final project presentation slides
+
 ## Repository structure
 
 ```
 Class-Project/
 ├── README.md
+├── Report/
+│   └── Report.docx
+├── Presentation/
+│   └── Presentation.pptx
 ├── Data/
 │   ├── CompiledPhytoplanktonData.xlsx
 │   ├── CompiledTSData.xlsx
